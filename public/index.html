@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Music App</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://kit.fontawesome.com/9c310d0d76.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <div class="logo"></div>
+            <nav class="nav">
+                <a href="/" data-link><i class="fa-solid fa-house"></i>Home</a>
+                <a href="/explore" data-link><i class="fa-solid fa-compass"></i>Explore</a>
+                <a href="/genres" data-link><i class="fa-solid fa-tags"></i>Genres</a>
+                <a href="/songs" data-link><i class="fa-solid fa-music"></i>Songs</a>
+                <a href="/artists" data-link><i class="fa-solid fa-user"></i>Artists</a>
+                <a href="/albums" data-link><i class="fa-solid fa-record-vinyl"></i>Albums</a>
+                <hr>
+                <a href="/playlists" data-link><i class="fa-solid fa-list-ul"></i>Your Playlists</a>
+                <a href="/liked" data-link><i class="fa-solid fa-heart"></i>Liked Songs</a>
+                <hr>
+                <a href="/episodes" data-link><i class="fa-solid fa-podcast"></i>Your Episodes</a>
+            </nav>
+        </aside>
+        <main class="main">
+            <header class="navbar">
+                <input type="text" name="search" id="search" class="search" placeholder="Search for music...">
+                <div class="user-menu">
+                    <div class="user-avatar"></div>
+                    <div class="details">
+                        <h4>User Name</h4>
+                        <p>User Email</p>
+                    </div>
+                </div>
+            </header>
+            <div class="content" id="app-content">
+                <!-- Dynamic content loads here -->
+            </div>
+        </main>
+        <footer class="player">
+            <div class="song-info">
+                <img src="" alt="">
+                <div class="details">
+                    <h4>Song Name</h4>
+                    <p>Artist Name</p>
+                </div>
+                <button class="like"></button>
+            </div>
+            <div class="controls">
+                <div class="buttons">
+                    <i class="fa-solid fa-shuffle"></i>
+                    <i class="fa-solid fa-backward-step"></i>
+                    <i class="fa-solid fa-play"></i>
+                    <i class="fa-solid fa-forward-step"></i>
+                    <i class="fa-solid fa-repeat"></i>
+                </div>
+                <div class="progress-bar">
+                    <span class="current-time">0:00</span>
+                    <input type="range" min="0" max="100" value="0">
+                    <span class="total-time">3:45</span>
+                </div>
+            </div>
+            <div class="additional-controls">
+                <i class="fa-solid fa-list-ol"></i>
+                <i class="fa-solid fa-sliders"></i>
+                <i class="fa-solid fa-volume-high"></i>
+                <input type="range" min="0" max="100" value="50" class="volume-slider">
+            </div>
+        </footer>
+    </div>
+    <script src="/js/router.js"></script>
+</body>
+
+</html>
